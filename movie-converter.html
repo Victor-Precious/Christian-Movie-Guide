@@ -172,7 +172,7 @@
   <div class="topics-note">
     <strong>A movie can be in more than one topic</strong> — just separate them with commas in the Topic column, e.g. <code>Family, Hope</code>. It'll appear on both shelves.<br><br>
     <strong>Each topic must exactly match one of these</strong> (case-sensitive):<br>
-    <code>New Releases</code> · <code>Newly found</code> · <code>Salvation</code> · <code>Redemption</code> · <code>Forgiveness/Reconciliation</code> · <code>Repentance/Restoration</code> · <code>Spiritual Enlightenment</code> · <code>Hope</code> · <code>Faith</code> · <code>Consecration</code> · <code>Addictions</code> · <code>Brotherly Love and Sacrifice</code> · <code>Purpose Fulfilment</code> · <code>Deliverance/Spiritual Warfare</code> · <code>Evangelism</code> · <code>Children</code> · <code>Young Adults</code> · <code>Couples</code> · <code>Parents</code> · <code>Ministers</code> · <code>Love Relationship</code> · <code>Family</code> · <code>Old classics</code><br><br>
+    <code>New Releases</code> · <code>Salvation</code> · <code>Redemption</code> · <code>Forgiveness/Reconciliation</code> · <code>Repentance/Restoration</code> · <code>Spiritual Enlightenment</code> · <code>Hope</code> · <code>Faith</code> · <code>Consecration</code> · <code>Addictions</code> · <code>Brotherly Love and Sacrifice</code> · <code>Purpose Fulfilment</code> · <code>Deliverance/Spiritual Warfare</code> · <code>Evangelism</code> · <code>Children</code> · <code>Young Adults</code> · <code>Couples</code> · <code>Parents</code> · <code>Ministers</code> · <code>Love Relationship</code> · <code>Family</code> · <code>Series</code> · <code>Animations</code> · <code>Old Classics</code><br><br>
     Adding a brand-new topic? You'll also need to add a matching shelf (with the same <code>data-topic</code> value) to your HTML — this tool will still convert it, but it won't show up on the site until that shelf exists.
   </div>
 </div>
@@ -233,7 +233,6 @@
   // =========================================================
   const KNOWN_TOPICS = [
     "New Releases",
-    "Newly found",
     "Salvation",
     "Redemption",
     "Forgiveness/Reconciliation",
@@ -254,7 +253,9 @@
     "Ministers",
     "Love Relationship",
     "Family",
-    "Old classics"
+    "Series",
+    "Animations",
+    "Old Classics"
   ];
 
   const dropzone = document.getElementById('dropzone');
