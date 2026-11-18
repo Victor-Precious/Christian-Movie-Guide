@@ -402,6 +402,7 @@ const MOVIES = [
     // (already listed above — appears on multiple shelves via its topics array)
     { title: "House on fire", topics: ["Series", "Family"], youtubeUrl: "https://youtube.com/playlist?list=PLcJSLelhBz4fG9coYDaFnuNhAHZI-XL44&si=Lhhk_6KiVBSdJXoj", duration: "Series" },
     { title: "The Bensons", topics: ["Series", "Family"], youtubeUrl: "https://youtube.com/playlist?list=PLK6Mk0Q9FayPeuqcEyaj_Unw3w2MxwWJr&si=EDjXEKeFl1d3rn06", duration: "Series" },
+    { title: "Rebuild (New Wine S2)", topics: ["Family"], youtubeUrl: "https://youtu.be/cIxrbwlRHqM?si=2dOuVU30-SGtc6NE", duration: "2h 41m" },
   
     // ----- Parents -----
     // (already listed above — appears on multiple shelves via its topics array)
@@ -736,6 +737,7 @@ const MOVIES = [
     // (already listed above — appears on multiple shelves via its topics array)
     // (already listed above — appears on multiple shelves via its topics array)
     // (already listed above — appears on multiple shelves via its topics array)
+    { title: "Woli Abe Ofin (The Unhealed Prophet)", topics: ["Ministers"], youtubeUrl: "https://youtu.be/1VUs3-gvrMk?si=Gj-d6wWyRlBZZmFG", duration: "1h 27m" },
   
     // ----- Deliverance/Spiritual Warfare -----
     { title: "Slaughter's Clinic", topics: ["Deliverance/Spiritual Warfare"], youtubeUrl: "https://youtu.be/oKXfxp7NmRQ?si=tW0ydAI1x8JfLqZu", duration: "1h 49m" },
@@ -814,6 +816,7 @@ const MOVIES = [
     // (already listed above — appears on multiple shelves via its topics array)
     // (already listed above — appears on multiple shelves via its topics array)
     // (already listed above — appears on multiple shelves via its topics array)
+    { title: "Spirituals 5", topics: ["Deliverance/Spiritual Warfare"], youtubeUrl: "https://youtu.be/_MwBbFvegk0?si=1TlFk9M1g1pu7kiz", duration: "1h 56m" },
   
     // ----- Forgiveness/Reconciliation -----
     // (already listed above — appears on multiple shelves via its topics array)
@@ -1216,11 +1219,22 @@ const MOVIES = [
     // (already listed above — appears on multiple shelves via its topics array)
     // (already listed above — appears on multiple shelves via its topics array)
   
+    // ----- Relationship/Young Adults -----
+    { title: "Labels", topics: ["Relationship/Young Adults"], youtubeUrl: "https://youtu.be/NLu_khJyva8?si=DVK9T25TVPebGtI1", duration: "1h 30m" },
+  
     // ----- New Releases -----
-    { title: "Rebuild (New Wine S2)", topics: ["New Releases"], youtubeUrl: "https://youtu.be/cIxrbwlRHqM?si=2dOuVU30-SGtc6NE", duration: "2h 41m" },
-    { title: "Woli Abe Ofin (The Unhealed Prophet)", topics: ["New Releases"], youtubeUrl: "https://youtu.be/1VUs3-gvrMk?si=Gj-d6wWyRlBZZmFG", duration: "1h 27m" },
-    { title: "Labels", topics: ["New Releases"], youtubeUrl: "https://youtu.be/NLu_khJyva8?si=DVK9T25TVPebGtI1", duration: "1h 30m" },
-    { title: "Spirituals 5", topics: ["New Releases"], youtubeUrl: "https://youtu.be/_MwBbFvegk0?si=1TlFk9M1g1pu7kiz", duration: "1h 56m" },
+    { title: "NUEL", topics: ["New Releases"], youtubeUrl: "https://youtu.be/XwJ607fj4bk?si=GYhVLtxamZWhYJ8d", duration: "1h 43m" },
+    { title: "PRIESTHOOD", topics: ["New Releases"], youtubeUrl: "https://youtu.be/SDsbIDcVwAo?si=Zw1S2oVZf5SVXpJM", duration: "1h 07m" },
+    { title: "NAJERIUM", topics: ["New Releases"], youtubeUrl: "https://youtu.be/1u6Hk5WPHek?si=-6nAuLAVJkEP0lnG", duration: "22m" },
+    { title: "WITH GOD", topics: ["New Releases"], youtubeUrl: "https://youtu.be/y3Cguc6pf94?si=M14NJ8NNehUoNXoZ", duration: "4m" },
+    { title: "They Come in the Night", topics: ["New Releases"], youtubeUrl: "https://youtu.be/hhGYbAvYLMg?si=2dpryl1phK44oPb9", duration: "13m" },
+  
+    // ----- Newly found -----
+    { title: "A PLATE OF POTTAGE", topics: ["Newly found"], youtubeUrl: "https://youtu.be/zTiautfVjBw?si=5kcTu-pknIYthhdO", duration: "22m" },
+    { title: "The Day God Stopped Answering", topics: ["Newly found"], youtubeUrl: "https://youtu.be/5G5-ge6P2Jc?si=opsDFAn0Cq4lIGk5", duration: "15m" },
+    { title: "The 5 I Will", topics: ["Newly found"], youtubeUrl: "https://youtu.be/yNcrtvXm408?si=vi8G27Gjij_wfGKC", duration: "11m" },
+    { title: "THE SILENCE", topics: ["Newly found"], youtubeUrl: "https://youtu.be/I6doNyVpCp8?si=dKde74WtbCupHn4R", duration: "14m" },
+    { title: "The Quiet Battle", topics: ["Newly found"], youtubeUrl: "https://youtu.be/lUZi78K8NKk?si=EWuAAwtWY9c0OTJm", duration: "17m" },
   ];
 
 /* =========================================================
