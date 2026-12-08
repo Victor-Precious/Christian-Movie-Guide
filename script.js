@@ -30,7 +30,7 @@
    Tip: the movie-converter.html tool can generate this whole array
    for you from a spreadsheet.
    ========================================================= */
-const MOVIES = [
+   const MOVIES = [
     // ----- Relationship -----
     { title: "Wishlist", topics: ["Relationship", "Young Adults"], youtubeUrl: "https://youtu.be/ZCmfS93uw9c?si=2OJKxvcBnRX9ovuz", duration: "41m" },
     { title: "When Love Fails", topics: ["Relationship", "Young Adults"], youtubeUrl: "https://youtu.be/ANEpEqXHzNs?si=VWvvC0KwrztFBl22", duration: "2h 06m" },
@@ -109,6 +109,9 @@ const MOVIES = [
     { title: "Winds of my Will 1", topics: ["Deliverance/Spiritual Warfare", "Relationship", "Family", "Young Adults", "Couples"], youtubeUrl: "https://youtu.be/2aP4vvcjRm0?si=3vxOFrLHo0LIzMj2", duration: "1h 26m" },
     { title: "Winds of my Will 2", topics: ["Deliverance/Spiritual Warfare", "Relationship", "Family", "Young Adults", "Couples"], youtubeUrl: "https://youtu.be/Xc0jchKtYxI?si=iA9JGYSD7XeHXAvj", duration: "1h 25m" },
     { title: "JUST US GIRLS", topics: ["Series", "Young Adults", "Relationship"], youtubeUrl: "https://youtube.com/playlist?list=PLjtl8K504z7JOwDQ_1mwxuQZRpMIBFInJ&si=7jMPcdQxQEmGQjZj", duration: "Series" },
+    { title: "Labels", topics: ["Relationship", "Young Adults"], youtubeUrl: "https://youtu.be/NLu_khJyva8?si=DVK9T25TVPebGtI1", duration: "1h 30m" },
+    { title: "PRIESTHOOD", topics: ["Relationship", "Young Adults", "Couples"], youtubeUrl: "https://youtu.be/SDsbIDcVwAo?si=Zw1S2oVZf5SVXpJM", duration: "1h 07m" },
+    { title: "NAJERIUM", topics: ["Relationship", "Young Adults"], youtubeUrl: "https://youtu.be/1u6Hk5WPHek?si=-6nAuLAVJkEP0lnG", duration: "22m" },
   
     // ----- Young Adults -----
     // (already listed above — appears on multiple shelves via its topics array)
@@ -323,6 +326,13 @@ const MOVIES = [
     { title: "Him, Her & I (Season 3)", topics: ["Series", "Young Adults"], youtubeUrl: "https://youtube.com/playlist?list=PLK6Mk0Q9FayPjbs4nGIP9r4wtlPqc7FyY&si=9DVvCg67OPNkrFyK", duration: "Series" },
     { title: "Him, Her & I (Season 4)", topics: ["Series", "Young Adults"], youtubeUrl: "https://youtube.com/playlist?list=PLK6Mk0Q9FayORxYpKAsbowOwsFgD3AK1D&si=PJJ1xNTI1LQ2iElK", duration: "Series" },
     { title: "Stepping into Maggie's Shoes", topics: ["Series", "Young Adults"], youtubeUrl: "https://youtube.com/playlist?list=PLK6Mk0Q9FayOgboqaRiVd9Gn6I7kSShaj&si=p1iXSQ_RHNsxsR0j", duration: "Series" },
+    // (already listed above — appears on multiple shelves via its topics array)
+    { title: "NUEL", topics: ["Young Adults"], youtubeUrl: "https://youtu.be/XwJ607fj4bk?si=GYhVLtxamZWhYJ8d", duration: "1h 43m" },
+    // (already listed above — appears on multiple shelves via its topics array)
+    // (already listed above — appears on multiple shelves via its topics array)
+    { title: "They Come in the Night", topics: ["Young Adults", "Spiritual Enlightenment"], youtubeUrl: "https://youtu.be/hhGYbAvYLMg?si=2dpryl1phK44oPb9", duration: "13m" },
+    { title: "A PLATE OF POTTAGE", topics: ["Young Adults"], youtubeUrl: "https://youtu.be/zTiautfVjBw?si=5kcTu-pknIYthhdO", duration: "22m" },
+    { title: "The 5 I Will", topics: ["Spiritual Enlightenment", "Young Adults"], youtubeUrl: "https://youtu.be/yNcrtvXm408?si=vi8G27Gjij_wfGKC", duration: "11m" },
   
     // ----- Family -----
     // (already listed above — appears on multiple shelves via its topics array)
@@ -586,6 +596,7 @@ const MOVIES = [
     // (already listed above — appears on multiple shelves via its topics array)
     { title: "He is all that matters", topics: ["Series", "Couples"], youtubeUrl: "https://youtube.com/playlist?list=PL8yYLuZBv87RNT57JPvZAa-sFhACem7tl&si=3IpsMNQXFF_N9QDP", duration: "Series" },
     { title: "Husband and Wife", topics: ["Series", "Couples"], youtubeUrl: "https://youtube.com/playlist?list=PLi7v8rgaSO0MgtiIBiAhvjj976EIcnAa4&si=rOuCCREao4eazgsr", duration: "Series" },
+    // (already listed above — appears on multiple shelves via its topics array)
   
     // ----- Spiritual Enlightenment -----
     { title: "The Last Door", topics: ["Spiritual Enlightenment"], youtubeUrl: "https://youtu.be/UZFMIF2Fa-o?si=INbEGNTrO1Fy4rCg", duration: "2h 22m" },
@@ -681,6 +692,10 @@ const MOVIES = [
     // (already listed above — appears on multiple shelves via its topics array)
     { title: "When God Becomes Stingy", topics: ["Spiritual Enlightenment"], youtubeUrl: "https://youtu.be/AXDSGfQkdbk?si=jlm6uivxhej6qHk2", duration: "1h 31m" },
     { title: "Why The Vacuum", topics: ["Spiritual Enlightenment"], youtubeUrl: "https://youtu.be/a61My4s4-zQ?si=qMrdpHRtoKsVKqKm", duration: "11m" },
+    // (already listed above — appears on multiple shelves via its topics array)
+    { title: "WITH GOD", topics: ["Spiritual Enlightenment"], youtubeUrl: "https://youtu.be/y3Cguc6pf94?si=M14NJ8NNehUoNXoZ", duration: "4m" },
+    // (already listed above — appears on multiple shelves via its topics array)
+    { title: "The Day God Stopped Answering", topics: ["Spiritual Enlightenment"], youtubeUrl: "https://youtu.be/5G5-ge6P2Jc?si=opsDFAn0Cq4lIGk5", duration: "15m" },
     // (already listed above — appears on multiple shelves via its topics array)
   
     // ----- Ministers -----
@@ -817,6 +832,7 @@ const MOVIES = [
     // (already listed above — appears on multiple shelves via its topics array)
     // (already listed above — appears on multiple shelves via its topics array)
     { title: "Spirituals 5", topics: ["Deliverance/Spiritual Warfare"], youtubeUrl: "https://youtu.be/_MwBbFvegk0?si=1TlFk9M1g1pu7kiz", duration: "1h 56m" },
+    { title: "The Quiet Battle", topics: ["Deliverance/Spiritual Warfare"], youtubeUrl: "https://youtu.be/lUZi78K8NKk?si=EWuAAwtWY9c0OTJm", duration: "17m" },
   
     // ----- Forgiveness/Reconciliation -----
     // (already listed above — appears on multiple shelves via its topics array)
@@ -987,6 +1003,7 @@ const MOVIES = [
     // (already listed above — appears on multiple shelves via its topics array)
     { title: "When God is silent", topics: ["Faith", "Hope"], youtubeUrl: "https://youtu.be/E4HdiMNLh0w?si=lk-MJIBLuekHNNXY", duration: "1h 58m" },
     // (already listed above — appears on multiple shelves via its topics array)
+    { title: "THE SILENCE", topics: ["Faith"], youtubeUrl: "https://youtu.be/I6doNyVpCp8?si=dKde74WtbCupHn4R", duration: "14m" },
   
     // ----- Addictions -----
     // (already listed above — appears on multiple shelves via its topics array)
@@ -1219,22 +1236,12 @@ const MOVIES = [
     // (already listed above — appears on multiple shelves via its topics array)
     // (already listed above — appears on multiple shelves via its topics array)
   
-    // ----- Relationship/Young Adults -----
-    { title: "Labels", topics: ["Relationship/Young Adults"], youtubeUrl: "https://youtu.be/NLu_khJyva8?si=DVK9T25TVPebGtI1", duration: "1h 30m" },
-  
     // ----- New Releases -----
-    { title: "NUEL", topics: ["New Releases"], youtubeUrl: "https://youtu.be/XwJ607fj4bk?si=GYhVLtxamZWhYJ8d", duration: "1h 43m" },
-    { title: "PRIESTHOOD", topics: ["New Releases"], youtubeUrl: "https://youtu.be/SDsbIDcVwAo?si=Zw1S2oVZf5SVXpJM", duration: "1h 07m" },
-    { title: "NAJERIUM", topics: ["New Releases"], youtubeUrl: "https://youtu.be/1u6Hk5WPHek?si=-6nAuLAVJkEP0lnG", duration: "22m" },
-    { title: "WITH GOD", topics: ["New Releases"], youtubeUrl: "https://youtu.be/y3Cguc6pf94?si=M14NJ8NNehUoNXoZ", duration: "4m" },
-    { title: "They Come in the Night", topics: ["New Releases"], youtubeUrl: "https://youtu.be/hhGYbAvYLMg?si=2dpryl1phK44oPb9", duration: "13m" },
-  
-    // ----- Newly found -----
-    { title: "A PLATE OF POTTAGE", topics: ["Newly found"], youtubeUrl: "https://youtu.be/zTiautfVjBw?si=5kcTu-pknIYthhdO", duration: "22m" },
-    { title: "The Day God Stopped Answering", topics: ["Newly found"], youtubeUrl: "https://youtu.be/5G5-ge6P2Jc?si=opsDFAn0Cq4lIGk5", duration: "15m" },
-    { title: "The 5 I Will", topics: ["Newly found"], youtubeUrl: "https://youtu.be/yNcrtvXm408?si=vi8G27Gjij_wfGKC", duration: "11m" },
-    { title: "THE SILENCE", topics: ["Newly found"], youtubeUrl: "https://youtu.be/I6doNyVpCp8?si=dKde74WtbCupHn4R", duration: "14m" },
-    { title: "The Quiet Battle", topics: ["Newly found"], youtubeUrl: "https://youtu.be/lUZi78K8NKk?si=EWuAAwtWY9c0OTJm", duration: "17m" },
+    { title: "Enslaved", topics: ["New Releases"], youtubeUrl: "https://youtu.be/kwVR3gcJbek?si=EL98TeyEYRq_ud97", duration: "2h 21m" },
+    { title: "The Journey I never asked for", topics: ["New Releases"], youtubeUrl: "https://youtu.be/-0rUCf5dqhA?si=x61f19jk8JH0xhQJ", duration: "49m" },
+    { title: "Sweet Lies", topics: ["New Releases"], youtubeUrl: "https://youtu.be/ROloUtRyt-w?si=XUZ7D22iv_BgNrNF", duration: "1h 11m" },
+    { title: "No Identity", topics: ["New Releases"], youtubeUrl: "https://youtu.be/cQlaTpFnEl0?si=knO_HtweoM_xqrKa", duration: "1h 04m" },
+    { title: "The Wilderness Code", topics: ["New Releases"], youtubeUrl: "https://youtu.be/MPLR5QD49FQ?si=aBxyKGTATXx3g1pv", duration: "1h 54m" },
   ];
 
 /* =========================================================
